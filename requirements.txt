@@ -1,0 +1,42 @@
+# Core
+langgraph
+langchain-core
+langchain-anthropic
+langchain-community
+
+# Tools
+langchain-tavily
+arxiv
+requests
+beautifulsoup4
+
+# Persistence
+langgraph-checkpoint-sqlite
+aiosqlite
+
+# Validation
+pydantic
+python-dotenv
+typing-extensions
+
+# Serving
+langgraph-cli
+langgraph-sdk
+streamlit
+streamlit-chat
+
+# Evaluation
+langsmith
+pytest
+pytest-asyncio
+deepeval
+
+# Dev
+ruff
+mypy
+ipykernel
+rich
+
+# offline
+langchain-ollama
+ollama
